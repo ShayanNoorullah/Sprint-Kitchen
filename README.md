@@ -1,5 +1,7 @@
 # Sprint Kitchen — Web Application
 
+**Live demo:** [sprint-kitchen.shayannoorullah.tech](https://sprint-kitchen.shayannoorullah.tech)
+
 > A modern, full-featured restaurant ordering and management system built as a single-page web application.
 
 **Team:** Sprint Innovators  
